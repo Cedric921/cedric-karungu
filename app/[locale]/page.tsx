@@ -41,3 +41,5 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     </>
   );
 }
+
+// this is an example of a changes in project
